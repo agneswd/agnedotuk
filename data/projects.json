@@ -39,8 +39,8 @@
       "description": "Codex, OpenCode, Antigravity, DeepSeek, and SuperGrok plan quotas for DankMaterialShell",
       "url": "https://github.com/agneswd/dms-ai-quotas",
       "languages": [
-        "QML",
-        "Shell"
+        "Shell",
+        "QML"
       ]
     },
     {
