@@ -36,7 +36,7 @@
     },
     {
       "title": "dms-ai-quotas",
-      "description": "Codex, OpenCode, Antigravity, DeepSeek, and SuperGrok plan quotas for DankMaterialShell",
+      "description": "Claude, Codex, GitHub Copilot, OpenCode Go, Z.ai, Kimi Code, DeepSeek, OpenRouter, Mistral, Grok, and Antigravity usage limits and balances in your Dux Modular Shell (DMS, formerly DankMaterialShell) bar.",
       "url": "https://github.com/agneswd/dms-ai-quotas",
       "languages": [
         "Shell",
