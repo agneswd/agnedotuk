@@ -125,6 +125,11 @@
       "url": "https://github.com/agneswd/dms-clipshare"
     },
     {
+      "title": "guildr-releases",
+      "description": "Guildr downloads and signed update feeds",
+      "url": "https://github.com/agneswd/guildr-releases"
+    },
+    {
       "title": "Stillpoint",
       "description": "Stillpoint is now Ronumi: github.com/agneswd/Ronumi",
       "url": "https://github.com/agneswd/Stillpoint"
