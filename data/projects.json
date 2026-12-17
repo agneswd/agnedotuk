@@ -10,14 +10,6 @@
       ]
     },
     {
-      "title": "osu-replay-studio",
-      "description": "Render osu! replays with skins, overlays, score animations, and thumbnails.",
-      "url": "https://github.com/agneswd/osu-replay-studio",
-      "languages": [
-        "TypeScript"
-      ]
-    },
-    {
       "title": "Dagsverk",
       "description": "Offline-first desktop timesheet, time balance, salary, and payroll reporting app",
       "url": "https://github.com/agneswd/Dagsverk",
@@ -58,6 +50,11 @@
       "title": "cordial",
       "description": "Open-source Roblox runtime for Linux. Cordial runs the Roblox client natively, no Wine, no Android emulator. Multi-instance launcher, customizable, GPL-3.0 and fully auditable. A direct alternative to Sober.",
       "url": "https://luohoa97.github.io/cordial/"
+    },
+    {
+      "title": "osu-replay-studio",
+      "description": "Render osu! replays with skins, overlays, score animations, and thumbnails.",
+      "url": "https://github.com/agneswd/osu-replay-studio"
     },
     {
       "title": "dms-plugin-registry",
