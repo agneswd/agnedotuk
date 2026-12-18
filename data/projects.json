@@ -122,9 +122,9 @@
       "url": "https://github.com/agneswd/dms-clipshare"
     },
     {
-      "title": "guildr-releases",
-      "description": "Guildr downloads and signed update feeds",
-      "url": "https://github.com/agneswd/guildr-releases"
+      "title": "tirilo-releases",
+      "description": "Tirilo downloads and signed updates (formerly Guildr)",
+      "url": "https://github.com/agneswd/tirilo-releases"
     },
     {
       "title": "Stillpoint",
