@@ -19,14 +19,6 @@
       ]
     },
     {
-      "title": "Ronumi",
-      "description": "An offline Android focus and screen-time app.",
-      "url": "https://ronumi.agne.uk",
-      "languages": [
-        "Kotlin"
-      ]
-    },
-    {
       "title": "dms-ai-quotas",
       "description": "Claude, Codex, GitHub Copilot, OpenCode Go, Z.ai, Kimi Code, DeepSeek, OpenRouter, Mistral, Grok, and Antigravity usage limits and balances in your Dux Modular Shell (DMS, formerly DankMaterialShell) bar.",
       "url": "https://github.com/agneswd/dms-ai-quotas",
@@ -52,9 +44,19 @@
       "url": "https://luohoa97.github.io/cordial/"
     },
     {
+      "title": "BUADive",
+      "description": "Ultra Fast Computer Use Agent Built in Rust. Speak while it works. Change your mind mid task",
+      "url": "https://github.com/agneswd/BUADive"
+    },
+    {
       "title": "osu-replay-studio",
       "description": "Render osu! replays with skins, overlays, score animations, and thumbnails.",
       "url": "https://github.com/agneswd/osu-replay-studio"
+    },
+    {
+      "title": "Ronumi",
+      "description": "An offline Android focus and screen-time app.",
+      "url": "https://ronumi.agne.uk"
     },
     {
       "title": "dms-plugin-registry",
